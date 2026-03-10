@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/farm_manager_graph"
+    app:startDestination="@id/farmManagerLoadFragment">
+
+    <fragment
+        android:id="@+id/farmManagerLoadFragment"
+        android:name="com.farmenegse.mensefa.lkjh.presentation.ui.load.FarmManagerLoadFragment"
+        android:label="FarmManagerLoadFragment" >
+        <action
+            android:id="@+id/action_farmManagerLoadFragment_to_farmManagerV"
+            app:destination="@id/farmManagerV"
+            app:popUpTo="@id/farm_manager_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/farmManagerV"
+        android:name="com.farmenegse.mensefa.lkjh.presentation.ui.view.FarmManagerV"
+        android:label="FarmManagerV" />
+</navigation>
