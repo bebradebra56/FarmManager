@@ -15,7 +15,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@drawable/ic_launcher_background" />
+        app:srcCompat="@drawable/farm_manager_back" />
 
 
     <androidx.constraintlayout.widget.Group
@@ -35,24 +35,24 @@
         android:id="@+id/farmManagerProgressText"
         android:layout_width="0dp"
         android:layout_height="70dp"
-        android:layout_marginStart="20dp"
-        android:layout_marginEnd="20dp"
+        android:layout_marginStart="19dp"
+        android:layout_marginEnd="21dp"
         app:layout_constraintBottom_toTopOf="@+id/farmManagerProgress"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:srcCompat="@drawable/ic_launcher_background" />
+        app:srcCompat="@drawable/farm_manager_loadi" />
 
     <ProgressBar
         android:id="@+id/farmManagerProgress"
-        android:layout_width="152dp"
-        android:layout_height="153dp"
+        android:layout_width="151dp"
+        android:layout_height="154dp"
         android:indeterminateTint="@color/white"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.51"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.57" />
+        app:layout_constraintVertical_bias="0.72" />
 
 
     <ImageView
@@ -66,14 +66,14 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.3"
-        app:srcCompat="@drawable/ic_launcher_background" />
+        app:srcCompat="@drawable/farm_manager_state" />
 
     <androidx.constraintlayout.widget.Group
         android:id="@+id/farmManagerNotiGroup"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:visibility="gone"
-        app:constraint_referenced_ids="farmManagerNotifText,farmManagerGrandButton,farmManagerSkipButton,farmManagerNotifText2,farmManagerNotiBack,farmManagerLogo" />
+        app:constraint_referenced_ids="farmManagerNotifText,farmManagerGrandButton,farmManagerSkipButton,farmManagerNotifText2,farmManagerNotiBack" />
 
     <ImageView
         android:id="@+id/farmManagerNotiBack"
@@ -84,28 +84,16 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@drawable/ic_launcher_background" />
-
-    <ImageView
-        android:id="@+id/farmManagerLogo"
-        android:layout_width="0dp"
-        android:layout_height="200dp"
-        android:layout_marginStart="30dp"
-        android:layout_marginEnd="30dp"
-        android:layout_marginBottom="20dp"
-        app:layout_constraintBottom_toTopOf="@+id/farmManagerNotifText"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:srcCompat="@drawable/ic_launcher_background" />
+        app:srcCompat="@drawable/farm_manager_portain" />
 
     <TextView
         android:id="@+id/farmManagerNotifText"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginStart="30dp"
+        android:layout_marginStart="31dp"
         android:layout_marginEnd="30dp"
         android:layout_marginBottom="6dp"
-        android:fontFamily="sans-serif"
+        android:fontFamily="@font/bagel_fat_one"
         android:gravity="center"
         android:shadowColor="@color/black"
         android:shadowDx="2"
@@ -127,8 +115,8 @@
         android:layout_marginStart="33dp"
         android:layout_marginEnd="31dp"
         android:layout_marginBottom="10dp"
-        android:background="@drawable/ic_launcher_background"
-        android:fontFamily="sans-serif"
+        android:background="@drawable/farm_manager_btn"
+        android:fontFamily="@font/bagel_fat_one"
         android:scaleX="1.2"
         android:scaleY="1.2"
         android:text="Yes, I Want Bonuses!"
@@ -138,13 +126,12 @@
         app:layout_constraintEnd_toEndOf="@+id/farmManagerNotifText"
         app:layout_constraintStart_toStartOf="@+id/farmManagerNotifText" />
 
-    <Button
+    <TextView
         android:id="@+id/farmManagerSkipButton"
         android:layout_width="0dp"
         android:layout_height="45dp"
         android:layout_marginBottom="11dp"
-        android:background="@drawable/ic_launcher_background"
-        android:fontFamily="sans-serif"
+        android:fontFamily="@font/bagel_fat_one"
         android:gravity="center"
         android:shadowColor="@color/white"
         android:shadowDx="2"
@@ -163,9 +150,9 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginStart="51dp"
-        android:layout_marginEnd="53dp"
+        android:layout_marginEnd="52dp"
         android:layout_marginBottom="13dp"
-        android:fontFamily="sans-serif"
+        android:fontFamily="@font/bagel_fat_one"
         android:gravity="center"
         android:letterSpacing="0"
         android:shadowColor="@color/black"
